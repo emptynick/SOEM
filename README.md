@@ -21,6 +21,8 @@ EtherCAT technology.
 
 See https://docs.rt-labs.com/soem
 
+Go to `/build` in VS command prompt (admin) run `cmake -DCMAKE_BUILD_TYPE=Release ..` then open .sln, change to release and compile
+
 # Contributions
 
 Contributions are welcome. If you want to contribute you will need to
